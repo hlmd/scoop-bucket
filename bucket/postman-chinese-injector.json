@@ -1,5 +1,5 @@
 {
-    "version": "1.11.5",
+    "version": "1.11.6",
     "description": "Postman 桌面端非官方汉化工具(与 Postman, Inc. 无关)",
     "homepage": "https://github.com/hlmd/postman-chinese-injector",
     "license": "MIT",
@@ -10,8 +10,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.5/postman-chinese-injector-win-x64.zip",
-            "hash": "0320c7bc1ad33fa81662e72e78e25563ec71561e12e63f55253baebaa354daa6"
+            "url": "https://github.com/hlmd/postman-chinese-injector/releases/download/v1.11.6/postman-chinese-injector-win-x64.zip",
+            "hash": "da00079b1f74c4cfcbfe91dc2b8cdf10c3e6a3eb8df8f1122e22add8de5ebf31"
         }
     },
     "bin": [
